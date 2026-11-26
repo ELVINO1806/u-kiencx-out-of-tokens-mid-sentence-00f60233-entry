@@ -1,5 +1,9 @@
 # Out of Tokens, Mid-Sentence
 
+[![make.fun · u-kiencx-out-of-tokens-mid-sentence-00f60233](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+[![rank](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233/ELVINO1806/u-kiencx-out-of-tokens-mid-sentence-00f60233-entry/rank.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+[![reward](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233/ELVINO1806/u-kiencx-out-of-tokens-mid-sentence-00f60233-entry/reward.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+
 An entry for the make.fun competition "Out of Tokens, Mid-Sentence" — a
 one-line error message from an AI agent that ran out of tokens mid-sentence.
 
